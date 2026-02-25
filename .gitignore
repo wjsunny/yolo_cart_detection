@@ -1,0 +1,6 @@
+.venv
+train_model/datasets
+train_model/runs
+train_model/cart_images
+test_images
+*.pt
